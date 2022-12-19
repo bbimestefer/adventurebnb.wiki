@@ -17,3 +17,19 @@ out and accessing your account information
 ![image](https://user-images.githubusercontent.com/72410777/208351274-7242526c-b233-4dfd-96b2-dfd53d778805.png)
 - Once you complete this form you will be sent to the page of the spot you just edited
 - Lastly, clicking the delete button will delete your spot for good and no one will be able to view it. Not even you (Delete).
+
+# Feature 2 - Reviews - 3/4 CRUD Feature
+- While logged in, clicking on a spot that is not yours, will allow you to leave a review for that spot by clicking the "Create a Review" button below
+![image](https://user-images.githubusercontent.com/72410777/208352308-85359ddf-9618-4551-93aa-f9590206dfed.png)
+- This will open up a form on that page that allows you to input imformation on that spot 
+![image](https://user-images.githubusercontent.com/72410777/208352380-6bd181da-c0c3-413a-8d18-0f9a2a9efcd5.png)
+- By hitting submit, it creates the review.
+- Your review will look something like this: 
+![image](https://user-images.githubusercontent.com/72410777/208352509-6b278de7-8621-4918-9fbd-3425862e40ce.png)
+- By clicking the delete button, you can delete your review from the spot.
+- You can access all of your reviews by following the directions in the spot feature to get to your account.
+- This will show all of your reviews and look something like this: 
+![image](https://user-images.githubusercontent.com/72410777/208352636-9fd9f644-0156-4933-88a4-47941582460c.png)
+
+
+
